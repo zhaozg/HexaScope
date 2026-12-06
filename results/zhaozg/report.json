@@ -1,6 +1,6 @@
 {
   "username": "zhaozg",
-  "generatedAt": "2026-11-29T06:22:55.384Z",
+  "generatedAt": "2026-12-06T06:32:55.171Z",
   "dimensions": [
     {
       "key": "technical",
@@ -30,13 +30,13 @@
     {
       "key": "debugging",
       "name": "问题排查",
-      "score": 89.4,
+      "score": 79.232,
       "weight": 0.15,
       "available": true,
       "evidence": [
-        "平均 Issue 响应 23.5 小时",
+        "平均 Issue 响应 31.4 小时（偏慢）",
         "Bug 修复提交 28 次，修复项得分 30.0/30",
-        "PR 合并率 98.0%，合并项得分 29.4/30"
+        "PR 合并率 97.4%，合并项得分 29.2/30"
       ]
     },
     {
@@ -58,7 +58,7 @@
       "weight": 0.15,
       "available": true,
       "evidence": [
-        "PR 平均描述 4088.2 字符（详实）",
+        "PR 平均描述 4410.3 字符（详实）",
         "Review 评论 576 条，得分 30.0/30",
         "Issue 讨论参与 413 次，得分 20.0/20",
         "协作过的贡献者 1 人，得分 2.0/20",
@@ -143,14 +143,14 @@
       "detail": ""
     }
   ],
-  "overallScore": 70.38555624893492,
+  "overallScore": 68.86035624893492,
   "disclaimer": "本报告基于 GitHub 公开数据自动生成，仅供参考。自我评估存在主观偏差（戏剧化），不构成招聘、评级或任何决策依据。",
   "coverage": {
     "availableDimensions": 6,
     "totalDimensions": 6,
     "notes": [
       "已扫描 8/100 个原创仓库的文件结构与 README",
-      "已采集活动样本：PR 50 条、Issue 50 条、代表性提交 5 条",
+      "已采集活动样本：PR 39 条、Issue 39 条、代表性提交 5 条",
       "未采集数据不会被记为 0 分，也不会稀释其他维度的表现。"
     ]
   }
